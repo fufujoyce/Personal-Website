@@ -1,2 +1,2 @@
-# personal-Website
-🚀 My personal website
+# Personal-Website
+🚀 My Personal website
